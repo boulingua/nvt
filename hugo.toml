@@ -115,6 +115,15 @@ enableRobotsTXT = true
   url = "/haftungsausschluss/"
   weight = 93
 [module]
+  # Status pages only. Draft flags alone do not prevent static downloads.
+  [[module.mounts]]
+    source = "content"
+    target = "content"
+    files = ["_index.md", "about.md", "materials/_index.md", "datenschutz.md", "haftungsausschluss.md", "impressum.md"]
+  [[module.mounts]]
+    source = "static"
+    target = "static"
+    files = ["!**"]
   # Import order is load-bearing, and it is the opposite of what reads
   # naturally. Hugo resolves module files FIRST-MATCH-WINS in listed order, so
   # the kit must come BEFORE hugo-coder to override it — the theme ships its own
