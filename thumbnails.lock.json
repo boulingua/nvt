@@ -1548,14 +1548,14 @@
     "width": 1000
   },
   "static/downloads/b1/unit05_eine-faehre-ohne-rueckfahrt_exam-teacher.pdf": {
-    "pdf_sha256": "00f0b26a38bd0e903d30af168f8eefd1fcc2f4549e255668e56f815f77f480cf",
-    "png_sha256": "d995888fc18b714da9563091f2c41d8781c0a2cedb1e56be96f09af73a0a96d4",
+    "pdf_sha256": "57ba6feffe148065a7ad725e92508eacb581a84821284ad66405934de843fe7c",
+    "png_sha256": "1c1ac2d367bc23affbfef23c3535739335292bc4bd951a04faf0b0377bd55695",
     "standard": "1000px",
     "width": 1000
   },
   "static/downloads/b1/unit05_eine-faehre-ohne-rueckfahrt_exam.pdf": {
-    "pdf_sha256": "1e244afbcb1476e8a740a0ad56520d6894aa6f31490abfcb8058ee00a091a4bf",
-    "png_sha256": "ca79172ed2a54bafaf0d2e41db78197b9b6e7ff0aec03db70c4db0fd027171fc",
+    "pdf_sha256": "e68c77c0885ada61aab01e99bf2ce27db9b9d87375d1b225f79e6b55f26a6796",
+    "png_sha256": "a689585f05e38dc160f808132539107e2288538ca3b778e4ee754f6446cc099b",
     "standard": "1000px",
     "width": 1000
   },
@@ -3048,7 +3048,7 @@
     "width": 1000
   },
   "static/materials/presentations/kurs-b1_unit05-eine-faehre-ohne-rueckfahrt.pdf": {
-    "pdf_sha256": "7e0eca4d9d1c397d8d5011030e4c2bac909e97d406b67b37315cb32fc8fa700b",
+    "pdf_sha256": "868880b7aa5af69dc3f13ed58b6b918af91a00ab5336b211e9f16916571daefb",
     "png_sha256": "705f43cfb25e1faee13334ddfa1fe2526939b58ddf6727334d90ace17b4a36f5",
     "standard": "1000px",
     "width": 1000
@@ -4656,14 +4656,14 @@
     "width": 1000
   },
   "static/materials/worksheets/kurs-b1_unit05-eine-faehre-ohne-rueckfahrt-teacher.pdf": {
-    "pdf_sha256": "43a4be8ce24f59fa1bff04ad94559dacfdfe823ba6e77628b9a26985450ca861",
-    "png_sha256": "9a3ee87788b77d485f55015f89452c0682cf59fce74123f32c02969917c15e1c",
+    "pdf_sha256": "5970ee369ff52cbbe23e50bc5ad71427077e9732f786dbab884f0ec9cc302bbf",
+    "png_sha256": "daa4327c0a64c5ddba666281226c5bf53e559127c4ea579e7683e32aa68b127b",
     "standard": "1000px",
     "width": 1000
   },
   "static/materials/worksheets/kurs-b1_unit05-eine-faehre-ohne-rueckfahrt.pdf": {
-    "pdf_sha256": "833aaf0630cf66d2ee2b4538183092b0997c17270b183cc3ee6ee4ab486a298e",
-    "png_sha256": "7af26919e1d08b1c3f382e2d3fb3842dad48b69ab982a972995da7fdc2fd0ddb",
+    "pdf_sha256": "72189ab9b7fa84f9fbd410941bbb9b7e52183a70a5418c769dbfa5eaf84e0da9",
+    "png_sha256": "2edc4a4453c13204309fb345a8601b42479913d84f71ef5a4356b8449770cf01",
     "standard": "1000px",
     "width": 1000
   },
