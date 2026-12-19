@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Bij het voorlezen van een oud protocol valt de zin 'De werksters waren het ermee eens'. Een handgeschreven randnotitie vraagt 'Wie heeft ons eigenlijk gevraagd?'. De herkomst van de notitie is onopgelost. Voor een luisterversie wil een acteur de randopmerking door een koor laten uitspreken, zodat de tegenstrijdigheid onmiskenbaar wordt. Het archief raadt terughoudendheid aan. De notitie staat met potlood aan de rand. De handschrift kan met zekerheid niet aan een persoon worden toegeschreven.
+Bij het voorlezen van een oud protocol valt de zin 'De werksters waren het ermee eens'. Een handgeschreven randnotitie vraagt 'Wie heeft ons eigenlijk gevraagd?'. De herkomst van de notitie is onopgelost. Voor een luisterversie wil een acteur de randopmerking door een koor laten uitspreken, zodat de tegenstrijdigheid onmiskenbaar wordt. Het archief raadt terughoudendheid aan. De notitie staat met potlood aan de rand. Het handschrift kan niet met zekerheid aan één persoon worden toegeschreven.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern
@@ -79,7 +79,7 @@ Vergleiche jede Antwort mit der zugehörigen Aufgabenstellung. Prüfe besonders 
 2. Je ein Punkt für eine präzise beantwortbare Frage, die zutreffende Antwort und eine thematisch passende offene Frage. Als Bezug für die erste Frage eignet sich etwa der folgende Ausschnitt.
 
 {{< tl block >}}
-De handschrift kan met zekerheid niet aan een persoon worden toegeschreven.
+Het handschrift kan niet met zekerheid aan één persoon worden toegeschreven.
 {{< /tl >}}
 
 3. Vergib je einen Punkt für die Umsetzung des Auftrags, einen korrekten Textbezug, die nachvollziehbare Reihenfolge und verständliche Formulierungen. Akzeptiere gleichwertige Lösungen. Ein bloßes Abschreiben erfüllt den Auftrag nicht. Bewerte denselben Fehler nur einmal.

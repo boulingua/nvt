@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Fachtexte vermitteln“ auf dem Lernblatt an. Falls du
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Een proef van een online catalogus toonde aan dat ervaren gebruikers een gewenst titel in een mediaan van veertig seconden vonden, vergeleken met vijftig seconden op de oude site. Eerstebezoekers namen langer op de nieuwe site, en vijf van de twintig nieuwkomers gaven de taak op. De conceptaankondiging luidt: “Onze nieuwe catalogus bespaart elke lezer tien seconden.” Een ontwerper wijst erop dat de proef alleen afgeronde zoekopdrachten registreerde bij het berekenen van de tijden. De bibliotheek bereidt zowel een openbare mededeling als een interne beslissing voor over het handhaven van een bemand helpdesk.
+Bij een proef met een online catalogus hadden ervaren gebruikers een mediane zoektijd van veertig seconden om de gevraagde titel te vinden. Op de oude site was dat vijftig seconden. Nieuwe bezoekers deden er op de nieuwe site langer over. Vijf van de twintig nieuwkomers gaven het op. De conceptaankondiging luidt: “Onze nieuwe catalogus bespaart elke lezer tien seconden.” Een ontwerper wijst erop dat de proef alleen afgeronde zoekopdrachten registreerde bij het berekenen van de tijden. De bibliotheek bereidt zowel een openbare mededeling als een interne beslissing voor over het handhaven van een bemande helpdesk.
 {{< /tl >}}
 
 Halte eine Aussage fest, bei der du sehr sicher bist, und eine, bei der du zögerst. Suche für beide den kürzesten brauchbaren Beleg.
@@ -75,7 +75,7 @@ Halte eine Aussage fest, bei der du sehr sicher bist, und eine, bei der du zöge
 **Aus dem Text**
 
 {{< tl block >}}
-Een · de · wijst · helpdesk
+Bij · was · tien · helpdesk
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-Een proef van een online catalogus toonde aan dat ervaren gebruikers een gewenst titel in een mediaan van veertig seconden vonden, vergeleken met vijftig seconden op de oude site. Eerstebezoekers namen langer op de nieuwe site, en vijf van de twintig nieuwkomers gaven de taak op. De conceptaankondiging luidt: “Onze nieuwe catalogus bespaart elke lezer tien seconden.” Een ontwerper wijst erop dat de proef alleen afgeronde zoekopdrachten registreerde bij het berekenen van de tijden. De bibliotheek bereidt zowel een openbare mededeling als een interne beslissing voor over het handhaven van een bemand 〔 … 〕.
+Bij een proef met een online catalogus hadden ervaren gebruikers een mediane zoektijd van veertig seconden om de gevraagde titel te vinden. Op de oude site was dat vijftig seconden. Nieuwe bezoekers deden er op de nieuwe site langer over. Vijf van de twintig nieuwkomers gaven het op. De conceptaankondiging luidt: “Onze nieuwe catalogus bespaart elke lezer tien seconden.” Een ontwerper wijst erop dat de proef alleen afgeronde zoekopdrachten registreerde bij het berekenen van de tijden. De bibliotheek bereidt zowel een openbare mededeling als een interne beslissing voor over het handhaven van een bemande 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

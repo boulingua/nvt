@@ -39,7 +39,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-In het eerste deel van een roman schrijft een kind: "Ik kon de zee horen". Dertig jaar later commentarieert een volwassen stem dezelfde scène met: "Er was daar alleen een straat". Beide tekstfragmenten dragen dezelfde ondertekening. De uitgeveres noemt het tweede deel een correctie. De slotpassage keert onverwacht terug naar het geluid van de golven. De commentaar staat tussen haakjes. In de kamer van het kind hing een grote schelp.
+In het eerste deel van een roman schrijft een kind: "Ik kon de zee horen". Dertig jaar later commentarieert een volwassen stem dezelfde scène met: "Er was daar alleen een straat". Beide tekstfragmenten dragen dezelfde ondertekening. De uitgeveres noemt het tweede deel een correctie. De slotpassage keert onverwacht terug naar het geluid van de golven. Het commentaar staat tussen haakjes. In de kamer van het kind hing een grote schelp.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern

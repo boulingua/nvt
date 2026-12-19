@@ -37,7 +37,7 @@ Arbeite zunächst allein. Du brauchst dieses Blatt und Platz für deine Antworte
 ## Lesetext
 
 {{< tl block >}}
-Ik werk op vrijdag in een café. Ik begin om acht uur. Om tien uur maak ik koffie. Mijn vriend komt om twaalf uur. Op zaterdag opent het café om negen uur.
+Ik werk op vrijdag in een café. Ik begin om acht uur. Om tien uur zet ik koffie. Mijn vriend komt om twaalf uur. Op zaterdag opent het café om negen uur.
 {{< /tl >}}
 
 ## Aufgabe 1 · Informationen sichern
@@ -77,7 +77,7 @@ Vergleiche jede Antwort mit der zugehörigen Aufgabenstellung. Prüfe besonders 
 2. Je ein Punkt für eine präzise beantwortbare Frage, die zutreffende Antwort und eine thematisch passende offene Frage. Als Bezug für die erste Frage eignet sich etwa der folgende Ausschnitt.
 
 {{< tl block >}}
-Ik werk op vrijdag in een café. Ik begin om acht uur. Om tien uur maak ik koffie. Mijn vriend komt om twaalf uur. Op zaterdag opent het café om negen uur.
+Ik werk op vrijdag in een café. Ik begin om acht uur. Om tien uur zet ik koffie. Mijn vriend komt om twaalf uur. Op zaterdag opent het café om negen uur.
 {{< /tl >}}
 
 3. Vergib je einen Punkt für die Umsetzung des Auftrags, einen korrekten Textbezug, die nachvollziehbare Reihenfolge und verständliche Formulierungen. Akzeptiere gleichwertige Lösungen. Ein bloßes Abschreiben erfüllt den Auftrag nicht. Bewerte denselben Fehler nur einmal.

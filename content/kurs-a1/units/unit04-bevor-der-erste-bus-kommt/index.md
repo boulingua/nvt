@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Morgens im Bad“ auf dem Lernblatt an. Falls du ohne 
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Mijn wekker gaat om zes uur. Ik sta om kwart voor zeven op. Om half zeven maak ik thee. Mijn bus vertrekt om zeven uur. Op zondag slaap ik tot negen uur. Er is geen bus op zondag.
+Mijn wekker gaat om zes uur. Ik sta om tien over zes op. Om half zeven zet ik thee. Mijn bus vertrekt om zeven uur. Op zondag slaap ik tot negen uur. Er is geen bus op zondag.
 {{< /tl >}}
 
 Gib jedem Satz ein Zeichen. Lege die Zeichen in eine Reihe. Verdecke einen Satz und finde anhand der Nachbarzeichen heraus, welche Angabe fehlt.
@@ -75,7 +75,7 @@ Gib jedem Satz ein Zeichen. Lege die Zeichen in eine Reihe. Verdecke einen Satz 
 **Aus dem Text**
 
 {{< tl block >}}
-Mijn · voor · bus · geen
+Mijn · over · bus · geen
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-〔 … 〕 wekker gaat om zes uur. Ik sta om kwart voor zeven op. Om half zeven maak ik thee. Mijn bus vertrekt om zeven uur. Op zondag slaap ik tot negen uur. Er is geen bus op zondag.
+〔 … 〕 wekker gaat om zes uur. Ik sta om tien over zes op. Om half zeven zet ik thee. Mijn bus vertrekt om zeven uur. Op zondag slaap ik tot negen uur. Er is geen bus op zondag.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.

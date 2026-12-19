@@ -69,7 +69,7 @@ Sieh dir die Zeichnung „Zwei Stimmen aus einem Buch“ auf dem Lernblatt an. F
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-In het eerste deel van een roman schrijft een kind: "Ik kon de zee horen". Dertig jaar later commentarieert een volwassen stem dezelfde scène met: "Er was daar alleen een straat". Beide tekstfragmenten dragen dezelfde ondertekening. De uitgeveres noemt het tweede deel een correctie. De slotpassage keert onverwacht terug naar het geluid van de golven. De commentaar staat tussen haakjes.
+In het eerste deel van een roman schrijft een kind: "Ik kon de zee horen". Dertig jaar later commentarieert een volwassen stem dezelfde scène met: "Er was daar alleen een straat". Beide tekstfragmenten dragen dezelfde ondertekening. De uitgeveres noemt het tweede deel een correctie. De slotpassage keert onverwacht terug naar het geluid van de golven. Het commentaar staat tussen haakjes.
 {{< /tl >}}
 
 Halte eine Aussage fest, bei der du sehr sicher bist, und eine, bei der du zögerst. Suche für beide den kürzesten brauchbaren Beleg.
@@ -77,7 +77,7 @@ Halte eine Aussage fest, bei der du sehr sicher bist, und eine, bei der du zöge
 **Aus dem Text**
 
 {{< tl block >}}
-In · later · ondertekening · haakjes
+In · later · De · haakjes
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -107,7 +107,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-In het eerste deel van een roman schrijft een kind: "Ik kon de zee horen". Dertig jaar later commentarieert een volwassen stem dezelfde scène met: "Er was daar alleen een straat". Beide tekstfragmenten dragen dezelfde 〔 … 〕. De uitgeveres noemt het tweede deel een correctie. De slotpassage keert onverwacht terug naar het geluid van de golven. De commentaar staat tussen haakjes.
+In het eerste deel van een roman schrijft een kind: "Ik kon de zee horen". Dertig jaar later commentarieert een volwassen stem dezelfde scène met: "Er was daar alleen een straat". Beide tekstfragmenten dragen dezelfde ondertekening. De uitgeveres noemt het tweede deel een correctie. De slotpassage keert onverwacht terug naar het geluid van de golven. Het commentaar staat tussen 〔 … 〕.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.
@@ -138,7 +138,7 @@ Gib deinem Gegenüber zuerst nur eine Fassung. Bitte um eine kurze Zusammenfassu
 3. Vergleiche die vollständige Schreibweise mit dem folgenden Abschnitt.
 
 {{< tl block >}}
-ondertekening
+haakjes
 {{< /tl >}}
 
 Bei Aufgabe 4 muss die erste Antwort aus dem Text hervorgehen. Die zusätzliche Frage geht darüber hinaus. Bei Aufgabe 5 bleibt die Kernaussage erhalten. Eine andere Formulierung ist möglich, wenn sie den Zusammenhang wahrt.

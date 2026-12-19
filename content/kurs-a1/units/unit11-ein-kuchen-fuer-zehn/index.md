@@ -67,7 +67,7 @@ Sieh dir die Zeichnung „Geburtstagstorte“ auf dem Lernblatt an. Falls du ohn
 ## 2. Lesen und verstehen {#input}
 
 {{< tl block >}}
-Het is vrijdag de verjaardag van Paz. We hebben een klein feestje thuis om vijf uur. Tien mensen komen. Er is een citroentaart. Houd je van citroen? We hebben ook banaan. Neem een kopje mee.
+Paz is vrijdag jarig. We hebben een klein feestje thuis om vijf uur. Er komen tien mensen. Er is een citroentaart. Houd je van citroen? We hebben ook bananen. Neem een kopje mee.
 {{< /tl >}}
 
 Setze eine Marke dort, wo die erste Information endet. Vergleiche die folgenden Wörter mit dem Anfang. Was ist neu, was kennst du schon?
@@ -75,7 +75,7 @@ Setze eine Marke dort, wo die erste Information endet. Vergleiche die folgenden 
 **Aus dem Text**
 
 {{< tl block >}}
-Het · een · Er · mee
+Paz · thuis · citroentaart · mee
 {{< /tl >}}
 
 Zeige jede dieser Stellen in der Vorlage. Wähle zwei aus. Schreibe neben die erste eine deutsche Bedeutung oder zeichne ein passendes Symbol. Übernimm die zweite mit den Wörtern, die unmittelbar davor oder danach stehen. Erkläre mit diesem Ausschnitt einer anderen Person, warum du genau diese Bedeutung gewählt hast.
@@ -105,7 +105,7 @@ Gib die Antwort zunächst auf Deutsch. Bei einem Beispiel für direkte Rede kann
 ### Aufgabe 3 · Eine Lücke schließen
 
 {{< tl block >}}
-〔 … 〕 is vrijdag de verjaardag van Paz. We hebben een klein feestje thuis om vijf uur. Tien mensen komen. Er is een citroentaart. Houd je van citroen? We hebben ook banaan. Neem een kopje mee.
+Paz is vrijdag jarig. We hebben een klein feestje thuis om vijf uur. Er komen tien mensen. Er is een 〔 … 〕. Houd je van citroen? We hebben ook bananen. Neem een kopje mee.
 {{< /tl >}}
 
 Decke den vollständigen Text ab. Ergänze die markierte Stelle aus dem Gedächtnis. Prüfe zuerst, ob der Sinn stimmt, und vergleiche danach die Schreibweise mit der Vorlage. Schreibe eine eigene Lernkarte mit der Lücke auf der Vorderseite und der richtigen Fassung auf der Rückseite.
@@ -136,7 +136,7 @@ Gib deinem Gegenüber zuerst nur eine Fassung. Bitte um eine kurze Zusammenfassu
 3. Vergleiche die vollständige Schreibweise mit dem folgenden Abschnitt.
 
 {{< tl block >}}
-Het
+citroentaart
 {{< /tl >}}
 
 Bei Aufgabe 4 muss die erste Antwort aus dem Text hervorgehen. Die zusätzliche Frage geht darüber hinaus. Bei Aufgabe 5 bleibt die Kernaussage erhalten. Eine andere Formulierung ist möglich, wenn sie den Zusammenhang wahrt.
