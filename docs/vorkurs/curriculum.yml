@@ -1,0 +1,59 @@
+# Conformance manifest — boulingua/nvt.
+#
+# Two fields, because they are two facts. `declared_conformance` is the TARGET
+# this course is aiming at; `conformance_status` is whether it has got there.
+# Collapsing them makes "aiming at core and not there yet" indistinguishable
+# from a lesser target, and a course does not aim at partial.
+#
+# A1 to B1 as the conformance floor, extending to `full` later. C2 is
+# explicitly out of scope in the ROADMAP and stays out of levels_claimed.
+
+framework: boulingua-curriculum
+framework_version: 1.3.0
+language: nl
+declared_conformance: core
+conformance_status: in-progress
+
+levels_claimed: [A1, A2, B1]
+
+# First A1 tranche: one teaching unit and its assessment now carry proposed
+# mappings. Pronunciation drafts and task evidence await review; no M2 or
+# achieved coverage claim follows from these two pages.
+pages:
+  A1: 2
+
+implements:
+  distinct_descriptors: 5
+  proposed: 2
+  asserted: 0
+realizations:
+- implements_id: A1.REC.overall-reading-comprehension.01
+  page: a1/units/unit01-erste-begegnung
+- implements_id: A1.INT.conversation.03
+  page: a1/units/unit01-erste-begegnung
+- implements_id: A1.INT.information-exchange.05
+  page: a1/units/unit01-erste-begegnung
+- implements_id: A1.LING.orthographic-control.01
+  page: a1/units/unit01-erste-begegnung
+- implements_id: A1.SOC.sociolinguistic-appropriateness.01
+  page: a1/units/unit01-erste-begegnung
+- implements_id: A1.REC.overall-reading-comprehension.01
+  page: a1/units/unit01-erste-begegnung-exam
+- implements_id: A1.INT.conversation.03
+  page: a1/units/unit01-erste-begegnung-exam
+- implements_id: A1.INT.information-exchange.05
+  page: a1/units/unit01-erste-begegnung-exam
+- implements_id: A1.LING.orthographic-control.01
+  page: a1/units/unit01-erste-begegnung-exam
+- implements_id: A1.SOC.sociolinguistic-appropriateness.01
+  page: a1/units/unit01-erste-begegnung-exam
+
+gaps: []
+# This empty list does not assert complete coverage. Review the proposed task
+# evidence in docs/first-tranche-review-2026-10-31.json, then identify and author
+# the remaining in-scope cells before claiming the declared target.
+
+out_of_scope: []
+# B2 and above are not out of scope — they are later. Out-of-scope means a cell
+# this course will never cover, and that is a decision with a reason, not a
+# sequencing note.
